@@ -1,0 +1,37 @@
+h1 {
+  font-size: larger;
+  text-align: center;
+  background-color: lightskyblue;
+  color: white;
+  padding: 40px;
+  margin: 40px;
+}
+nav {
+  font-size: medium;
+  border-radius: 100px;
+  background-color: blue;
+  padding: 20px;
+  margin: 20px;
+}
+a {
+  color: gold;
+  text-decoration: none;
+  margin: 15px;
+}
+h3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 50px;
+}
+footer {
+  text-align: center;
+  background-color: lightskyblue;
+  color: white;
+  padding: 20px;
+  margin: 20px;
+}
+@media screen and (max-width: 600px) {
+  h3 {
+    grid-template-columns: 1fr;
+  }
+}
